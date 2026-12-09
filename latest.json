@@ -4,7 +4,7 @@
     "exe_name":  "ClipSitSetup-1.0.0.exe",
     "exe_url":  "https://github.com/itsprem404/ClipSit/releases/download/v1.0.0/ClipSitSetup-1.0.0.exe",
     "exe_size_mb":  "342.4",
-    "sha256":  "dd4d5a4887e62bacb879450fed975f1d07bc32dcc91882333354030c4f189d60",
+    "sha256":  "078349ddc9494f47c0d9795294bbe5f86ddfd4f6ad7689098b16635a52dbf155",
     "release_page_url":  "https://clipsit.pages.dev",
     "notes":  "Native Windows desktop app with Pro Studio, Live Snipes, 1-click auto-updater, and FFmpeg/Remotion 9:16 Shorts rendering."
 }
