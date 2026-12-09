@@ -1,0 +1,20 @@
+CLIPSIT STUDIO - TERMS & CONDITIONS AND PRIVACY SUMMARY
+
+Effective Date: December 2026
+Full Online Terms & Feedback Portal: https://clipsit.pages.dev/terms
+
+1. Software License
+ClipSit Studio is provided free for personal and creator video clipping, live moment detection, and local desktop editing workflows. You retain full ownership and responsibility for every video clip, caption, and export created on your device.
+
+2. Local-First Processing & Optional Google Sign-In
+- All video processing, transcription, and exporting happen locally on your Windows PC under %LOCALAPPDATA%\ClipSit (or your chosen storage drive).
+- Google account sign-in is OPTIONAL. If you sign in or accept telemetry, only basic account identity (email/display name), app version, and install session timestamps are synced securely via Supabase so we can understand active usage and link feedback you submit.
+- You may use ClipSit offline without signing in.
+
+3. Creator Responsibility & Third-Party Platforms
+You are solely responsible for following YouTube, Twitch, Kick, and copyright rules for streams and clips you capture, edit, or publish.
+
+4. Warranty & Feedback
+ClipSit Studio is provided "AS IS" without warranty. Bug reports and feature requests can be submitted anytime on https://clipsit.pages.dev/feedback.
+
+By selecting "I accept the agreement" and installing ClipSit Studio, you agree to these Terms & Conditions.
