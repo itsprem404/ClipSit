@@ -4,7 +4,7 @@ Official binary releases and installer for **ClipSit Studio** — 100% local AI 
 
 - **Official Website & Download:** https://clipsit.pages.dev
 - **Latest Release:** `v1.0.0` ([Download ClipSitSetup-1.0.0.exe](https://github.com/itsprem404/ClipSit/releases/download/v1.0.0/ClipSitSetup-1.0.0.exe))
-- **SHA-256:** `dd4d5a4887e62bacb879450fed975f1d07bc32dcc91882333354030c4f189d60`
+- **SHA-256:** `6c1efe9eedd4899a2522ab695a736224a4a5f4cf7982c9`
 
 ## Verify Checksum (Windows Command Prompt)
 ```cmd
