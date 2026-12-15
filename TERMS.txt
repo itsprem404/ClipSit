@@ -1,20 +1,21 @@
 CLIPSIT STUDIO - TERMS & CONDITIONS AND PRIVACY SUMMARY
 
 Effective Date: December 2026
-Full Online Terms & Feedback Portal: https://clipsit.pages.dev/terms
+Full Online Terms: https://clipsit.pages.dev/terms
+Privacy Policy: https://clipsit.pages.dev/privacy-policy
+Refund Policy: https://clipsit.pages.dev/refund-policy
 
-1. Software License
-ClipSit Studio is provided free for personal and creator video clipping, live moment detection, and local desktop editing workflows. You retain full ownership and responsibility for every video clip, caption, and export created on your device.
+1. Software License & Memberships
+ClipSit Studio is distributed as compiled closed-source Windows software with a free Starter tier and optional paid Creator/Pro/Max memberships listed on https://clipsit.pages.dev/pricing. You retain 100% ownership and responsibility for every video clip, caption, and export created on your device. Decompiling, bypassing license checks, or redistributing modified binaries is prohibited.
 
-2. Local-First Processing & Optional Google Sign-In
-- All video processing, transcription, and exporting happen locally on your Windows PC under %LOCALAPPDATA%\ClipSit (or your chosen storage drive).
-- Google account sign-in is OPTIONAL. If you sign in or accept telemetry, only basic account identity (email/display name), app version, and install session timestamps are synced securely via Supabase so we can understand active usage and link feedback you submit.
-- You may use ClipSit offline without signing in.
+2. Local-First Processing, Google Sign-In & Single-Device Lock
+- All video processing, Whisper transcription, facecam tracking, and 9:16 exporting happen strictly locally on your Windows PC inside %LOCALAPPDATA%\ClipSit (or your chosen storage drive). Your video files are never uploaded to ClipSit servers.
+- Google account sign-in via Supabase Auth is required at launch to verify your membership tier, ClipCoins wallet, Nightbot cloud bookmarks, and single-device session lock (one active Windows PC per account; signing in on a second PC replaces the previous session), with a 72-hour offline verification grace window.
 
 3. Creator Responsibility & Third-Party Platforms
 You are solely responsible for following YouTube, Twitch, Kick, and copyright rules for streams and clips you capture, edit, or publish.
 
-4. Warranty & Feedback
-ClipSit Studio is provided "AS IS" without warranty. Bug reports and feature requests can be submitted anytime on https://clipsit.pages.dev/feedback.
+4. Warranty & Support
+ClipSit Studio is provided "AS IS" without warranty. Bug reports, billing queries, and deletion requests can be submitted anytime via https://clipsit.pages.dev/feedback or atickytofficial@gmail.com.
 
 By selecting "I accept the agreement" and installing ClipSit Studio, you agree to these Terms & Conditions.
