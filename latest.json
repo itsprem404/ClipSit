@@ -1,10 +1,10 @@
 {
-    "version":  "1.1.1",
-    "tag_name":  "v1.1.1",
-    "exe_name":  "ClipSitSetup-1.1.1.exe",
-    "exe_url":  "https://github.com/itsprem404/ClipSit/releases/download/v1.1.1/ClipSitSetup-1.1.1.exe",
-    "exe_size_mb":  "342.8",
-    "sha256":  "bd9de1856d74a95b22a7c79313e9444236ce04846802a90ce9ed270d3c0df3c4",
-    "release_page_url":  "https://clipsit.pages.dev",
-    "notes":  "Native Windows desktop app with Pro Studio, Live Snipes, 1-click auto-updater, and FFmpeg/Remotion 9:16 Shorts rendering."
+    "version": "1.1.2",
+    "tag_name": "v1.1.2",
+    "exe_name": "ClipSitSetup-1.1.2.exe",
+    "exe_url": "https://github.com/itsprem404/ClipSit/releases/download/v1.1.2/ClipSitSetup-1.1.2.exe",
+    "exe_size_mb": "342.8",
+    "sha256": "59549ed07caff54f202783736788333a6b1d1e8e4e1b8afd59438de928c037e6",
+    "release_page_url": "https://clipsit.pages.dev",
+    "notes": "Hotfix v1.1.2: Fixes Studio startup crash, adds per-tab error isolation & crash-screen auto-updater, 25-control plan quotas, and calm matte UI overhaul."
 }
